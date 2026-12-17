@@ -30,12 +30,11 @@
     "closeNavigation": "Zavřít navigaci"
   },
   "hero": {
-    "badge": "Hry • Technologie • Kontext",
-    "taglineLine1": "Rozplétáme hry, technologie a řemeslo na jejich pomezí.",
-    "taglineLine2": "Upřímné rozhovory. Jednou měsíčně.",
-    "latestEpisode": "Nejnovější epizoda \u2197",
-    "allEpisodes": "Všechny epizody",
-    "scroll": "POSUN"
+    "headline": "Hry pod",
+    "emphasis": "povrchem",
+    "summary": "Herní designér a technolog o tom, jak vznikají hry a co je pohání. Jednou měsíčně.",
+    "latestEpisode": "Nejnovější epizoda",
+    "allEpisodes": "Všechny epizody"
   },
   "about": {
     "label": "O pořadu",

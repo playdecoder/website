@@ -29,12 +29,11 @@
     "closeNavigation": "Close site navigation"
   },
   "hero": {
-    "badge": "Games • Tech • Context",
-    "taglineLine1": "We unpack games, technology, and the craft in between.",
-    "taglineLine2": "Honest conversations, once a month.",
-    "latestEpisode": "Latest Episode \u2197",
-    "allEpisodes": "All Episodes",
-    "scroll": "SCROLL"
+    "headline": "Beneath",
+    "emphasis": "the game",
+    "summary": "A game designer and a technologist explore how games are made and what makes them tick. Once a month.",
+    "latestEpisode": "Latest episode",
+    "allEpisodes": "All episodes"
   },
   "about": {
     "label": "About the Show",

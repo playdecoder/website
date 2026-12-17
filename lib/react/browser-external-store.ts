@@ -52,7 +52,7 @@ export function useHtmlDarkClass() {
   );
 }
 
-export type HeroWaveformEffect = "osc" | "bars";
+export type HeroWaveformEffect = "waves" | "osc" | "bars";
 
 function subscribeHeroWaveformEffect(onStoreChange: () => void) {
   window.addEventListener("hashchange", onStoreChange);
@@ -60,11 +60,13 @@ function subscribeHeroWaveformEffect(onStoreChange: () => void) {
 }
 
 function getHeroWaveformEffectSnapshot(): HeroWaveformEffect {
-  return window.location.hash.includes("hero-effect=bars") ? "bars" : "osc";
+  const hash = window.location.hash;
+  if (hash.includes("hero-effect=bars")) return "bars";
+  return hash.includes("hero-effect=osc") ? "osc" : "waves";
 }
 
 function getHeroWaveformEffectServerSnapshot(): HeroWaveformEffect {
-  return "osc";
+  return "waves";
 }
 
 export function useHeroWaveformEffect(): HeroWaveformEffect {
